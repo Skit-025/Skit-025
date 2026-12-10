@@ -24,27 +24,24 @@
 
 <br/>
 
----
+<div align="center">
 
-### `01 // FIELD NOTE · WHO'S WRITING THIS & WHY`
+<img src="profile.jpeg" width="240" alt="Aditya Prasad Barik" />
 
-<img align="right" width="265" src="profile.jpeg" alt="Aditya Prasad Barik" />
+<h2>A D I T Y A &nbsp; P R A S A D &nbsp; B A R I K</h2>
 
-> **I'm Aditya** — a B.Tech Computer Science student from India, somewhere between *"I finally understand backpropagation"* and *"why is my FastAPI server hanging again."* I build things in **Python** and increasingly in **C++** when Python's patience runs out.
+<sub>`India` &nbsp;·&nbsp; `CSE Undergrad` &nbsp;·&nbsp; `ML × Backend` &nbsp;·&nbsp; `Open to Internships`</sub>
 
-- **What I'm circling now:** Deep learning architectures I actually understand end-to-end (not just import), backend systems that don't fall over under load, and enough DSA to stop dreading interviews.
-- **How I work:** Slowly, then all at once. I read the docs before Stack Overflow — usually. I'd rather ship a small thing that works than a big thing that almost does.
-- **What I am not:** Not a 10x engineer. Not claiming mastery I haven't earned. Just logging progress in public and hoping it compounds.
+<br/><br/>
 
-```text
-  [ READ DOCS ] ──▶ [ PROTOTYPE ] ──▶ [ BREAK IT ] ──▶ [ BENCHMARK ] ──▶ [ SHIP & COMMIT ]
-        ▲                                                                        │
-        └────────────────────────── compound daily ──────────────────────────────┘
-```
+> *"Somewhere between understanding backpropagation and debugging why my FastAPI server is hanging again."*
 
-<br clear="right"/>
+<br/>
 
----
+**Building** end-to-end Deep Learning &amp; resilient Backends in **Python** &amp; **C++**.<br/>
+<sub>Not a 10x engineer — just shipping small things that work and compounding in public.</sub>
+
+</div>
 
 ---
 
@@ -52,120 +49,71 @@
 
 <!-- ═══════════════  TECH I REACH FOR  ═══════════════ -->
 
-<h1 align="center">🧰 What's in the Toolbox</h1>
-
-<p align="center"><sub>grouped by what I use them for, not to impress a scanner-bot</sub></p>
+<div align="center">
+  <h2>🧰 What's in the Toolbox</h2>
+  <sub>grouped by what I use them for, not to impress a scanner-bot</sub>
+</div>
 
 <br/>
 
-<div align="center">
-
-</div>
-
----
-
-#  Tech Stack
-
-<br>
-
-## 💻 Programming Languages
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-F5F5F7?style=for-the-badge&logo=python&logoColor=3776AB)
-![C++](https://img.shields.io/badge/C++-F5F5F7?style=for-the-badge&logo=cplusplus&logoColor=00599C)
-![C](https://img.shields.io/badge/C-F5F5F7?style=for-the-badge&logo=c&logoColor=A8B9CC)
-![Java](https://img.shields.io/badge/Java-F5F5F7?style=for-the-badge&logo=openjdk&logoColor=EA2D2E)
-![Bash](https://img.shields.io/badge/Bash-F5F5F7?style=for-the-badge&logo=gnubash&logoColor=4EAA25)
-
-</div>
-
-<br>
-
-## 🤖 Artificial Intelligence & Machine Learning
-
-<div align="center">
-
-![PyTorch](https://img.shields.io/badge/PyTorch-F5F5F7?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-F5F5F7?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
-![Keras](https://img.shields.io/badge/Keras-F5F5F7?style=for-the-badge&logo=keras&logoColor=D00000)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F5F5F7?style=for-the-badge&logo=scikit-learn&logoColor=F7931E)
-![OpenCV](https://img.shields.io/badge/OpenCV-F5F5F7?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
-![CUDA](https://img.shields.io/badge/CUDA-F5F5F7?style=for-the-badge&logo=nvidia&logoColor=76B900)
-
-</div>
-
-<br>
-
-## 📊 Data Science
-
-<div align="center">
-
-![NumPy](https://img.shields.io/badge/NumPy-F5F5F7?style=for-the-badge&logo=numpy&logoColor=013243)
-![Pandas](https://img.shields.io/badge/Pandas-F5F5F7?style=for-the-badge&logo=pandas&logoColor=150458)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-F5F5F7?style=for-the-badge&logo=matplotlib&logoColor=11557C)
-![SciPy](https://img.shields.io/badge/SciPy-F5F5F7?style=for-the-badge&logo=scipy&logoColor=8CAAE6)
-![Anaconda](https://img.shields.io/badge/Anaconda-F5F5F7?style=for-the-badge&logo=anaconda&logoColor=44A833)
-
-</div>
-
-<br>
-
-## 🌐 Backend Development
-
-<div align="center">
-
-![FastAPI](https://img.shields.io/badge/FastAPI-F5F5F7?style=for-the-badge&logo=fastapi&logoColor=009688)
-![Flask](https://img.shields.io/badge/Flask-F5F5F7?style=for-the-badge&logo=flask&logoColor=000000)
-![Django](https://img.shields.io/badge/Django-F5F5F7?style=for-the-badge&logo=django&logoColor=092E20)
-![Socket.io](https://img.shields.io/badge/Socket.io-F5F5F7?style=for-the-badge&logo=socketdotio&logoColor=010101)
-![Tomcat](https://img.shields.io/badge/Tomcat-F5F5F7?style=for-the-badge&logo=apachetomcat&logoColor=F8DC75)
-![Twilio](https://img.shields.io/badge/Twilio-F5F5F7?style=for-the-badge&logo=twilio&logoColor=F22F46)
-![NPM](https://img.shields.io/badge/NPM-F5F5F7?style=for-the-badge&logo=npm&logoColor=CB3837)
-
-</div>
-
-<br>
-
-## 🗄 Databases
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>💻 Languages &amp; ⚙️ Backend</strong><br/><br/>
+      <img height="25" src="https://img.shields.io/badge/Python-F5F5F7?style=for-the-badge&logo=python&logoColor=3776AB" />
+      <img height="25" src="https://img.shields.io/badge/C++-F5F5F7?style=for-the-badge&logo=cplusplus&logoColor=00599C" />
+      <img height="25" src="https://img.shields.io/badge/C-F5F5F7?style=for-the-badge&logo=c&logoColor=A8B9CC" />
+      <img height="25" src="https://img.shields.io/badge/Java-F5F5F7?style=for-the-badge&logo=openjdk&logoColor=EA2D2E" />
+      <img height="25" src="https://img.shields.io/badge/Bash-F5F5F7?style=for-the-badge&logo=gnubash&logoColor=4EAA25" />
+      <img height="25" src="https://img.shields.io/badge/FastAPI-F5F5F7?style=for-the-badge&logo=fastapi&logoColor=009688" />
+      <img height="25" src="https://img.shields.io/badge/Flask-F5F5F7?style=for-the-badge&logo=flask&logoColor=000000" />
+      <img height="25" src="https://img.shields.io/badge/Django-F5F5F7?style=for-the-badge&logo=django&logoColor=092E20" />
+      <img height="25" src="https://img.shields.io/badge/Socket.io-F5F5F7?style=for-the-badge&logo=socketdotio&logoColor=010101" />
+      <img height="25" src="https://img.shields.io/badge/Tomcat-F5F5F7?style=for-the-badge&logo=apachetomcat&logoColor=F8DC75" />
+      <img height="25" src="https://img.shields.io/badge/Twilio-F5F5F7?style=for-the-badge&logo=twilio&logoColor=F22F46" />
+      <img height="25" src="https://img.shields.io/badge/NPM-F5F5F7?style=for-the-badge&logo=npm&logoColor=CB3837" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>🤖 AI, ML &amp; 📊 Data Science</strong><br/><br/>
+      <img height="25" src="https://img.shields.io/badge/PyTorch-F5F5F7?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" />
+      <img height="25" src="https://img.shields.io/badge/TensorFlow-F5F5F7?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" />
+      <img height="25" src="https://img.shields.io/badge/Keras-F5F5F7?style=for-the-badge&logo=keras&logoColor=D00000" />
+      <img height="25" src="https://img.shields.io/badge/Scikit--Learn-F5F5F7?style=for-the-badge&logo=scikit-learn&logoColor=F7931E" />
+      <img height="25" src="https://img.shields.io/badge/OpenCV-F5F5F7?style=for-the-badge&logo=opencv&logoColor=5C3EE8" />
+      <img height="25" src="https://img.shields.io/badge/CUDA-F5F5F7?style=for-the-badge&logo=nvidia&logoColor=76B900" />
+      <img height="25" src="https://img.shields.io/badge/NumPy-F5F5F7?style=for-the-badge&logo=numpy&logoColor=013243" />
+      <img height="25" src="https://img.shields.io/badge/Pandas-F5F5F7?style=for-the-badge&logo=pandas&logoColor=150458" />
+      <img height="25" src="https://img.shields.io/badge/Matplotlib-F5F5F7?style=for-the-badge&logo=matplotlib&logoColor=11557C" />
+      <img height="25" src="https://img.shields.io/badge/SciPy-F5F5F7?style=for-the-badge&logo=scipy&logoColor=8CAAE6" />
+      <img height="25" src="https://img.shields.io/badge/Anaconda-F5F5F7?style=for-the-badge&logo=anaconda&logoColor=44A833" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🗄️ Databases &amp; ☁️ Cloud / DevOps</strong><br/><br/>
+      <img height="25" src="https://img.shields.io/badge/PostgreSQL-F5F5F7?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+      <img height="25" src="https://img.shields.io/badge/MySQL-F5F5F7?style=for-the-badge&logo=mysql&logoColor=4479A1" />
+      <img height="25" src="https://img.shields.io/badge/MongoDB-F5F5F7?style=for-the-badge&logo=mongodb&logoColor=47A248" />
+      <img height="25" src="https://img.shields.io/badge/AWS-F5F5F7?style=for-the-badge&logo=amazonaws&logoColor=FF9900" />
+      <img height="25" src="https://img.shields.io/badge/Azure-F5F5F7?style=for-the-badge&logo=microsoftazure&logoColor=0078D4" />
+      <img height="25" src="https://img.shields.io/badge/Vercel-F5F5F7?style=for-the-badge&logo=vercel&logoColor=000000" />
+      <img height="25" src="https://img.shields.io/badge/Netlify-F5F5F7?style=for-the-badge&logo=netlify&logoColor=00C7B7" />
+      <img height="25" src="https://img.shields.io/badge/Git-F5F5F7?style=for-the-badge&logo=git&logoColor=F05032" />
+      <img height="25" src="https://img.shields.io/badge/GitHub-F5F5F7?style=for-the-badge&logo=github&logoColor=181717" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>🎨 Creative &amp; Hardware</strong><br/><br/>
+      <img height="25" src="https://img.shields.io/badge/Blender-F5F5F7?style=for-the-badge&logo=blender&logoColor=F5792A" />
+      <img height="25" src="https://img.shields.io/badge/Canva-F5F5F7?style=for-the-badge&logo=canva&logoColor=00C4CC" />
+      <img height="25" src="https://img.shields.io/badge/NVIDIA-F5F5F7?style=for-the-badge&logo=nvidia&logoColor=76B900" />
+      <img height="25" src="https://img.shields.io/badge/AMD-F5F5F7?style=for-the-badge&logo=amd&logoColor=ED1C24" />
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-F5F5F7?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![MySQL](https://img.shields.io/badge/MySQL-F5F5F7?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![MongoDB](https://img.shields.io/badge/MongoDB-F5F5F7?style=for-the-badge&logo=mongodb&logoColor=47A248)
-
+  <sub>⚙️ <em>Code • Learn • Build • Deploy • Repeat</em></sub>
 </div>
-
-<br>
-
-## ☁ Cloud & DevOps
-
-<div align="center">
-
-![AWS](https://img.shields.io/badge/AWS-F5F5F7?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
-![Azure](https://img.shields.io/badge/Azure-F5F5F7?style=for-the-badge&logo=microsoftazure&logoColor=0078D4)
-![Vercel](https://img.shields.io/badge/Vercel-F5F5F7?style=for-the-badge&logo=vercel&logoColor=000000)
-![Netlify](https://img.shields.io/badge/Netlify-F5F5F7?style=for-the-badge&logo=netlify&logoColor=00C7B7)
-![Git](https://img.shields.io/badge/Git-F5F5F7?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-F5F5F7?style=for-the-badge&logo=github&logoColor=181717)
-
-</div>
-
-<br>
-
-## 🎨 Creative Toolkit
-
-<div align="center">
-
-![Blender](https://img.shields.io/badge/Blender-F5F5F7?style=for-the-badge&logo=blender&logoColor=F5792A)
-![Canva](https://img.shields.io/badge/Canva-F5F5F7?style=for-the-badge&logo=canva&logoColor=00C4CC)
-![NVIDIA](https://img.shields.io/badge/NVIDIA-F5F5F7?style=for-the-badge&logo=nvidia&logoColor=76B900)
-![AMD](https://img.shields.io/badge/AMD-F5F5F7?style=for-the-badge&logo=amd&logoColor=ED1C24)
-
-</div>
----
-
 <div align="center">
 
 ### ⚙️ *Code • Learn • Build • Deploy • Repeat*
@@ -174,7 +122,7 @@
 
 ---
 
-### `03 // SKILL RADAR & TELEMETRY`
+### `SKILL RADAR & TELEMETRY`
 
 <div align="center">
   <img width="100%" src="https://github.com/Skit-025/Skit-025/blob/main/assests/skill-radar.svg" alt="Skill Radar and Honest Telemetry" />
@@ -182,7 +130,7 @@
 
 ---
 
-### `04 // LIVE GITHUB TELEMETRY`
+### `LIVE GITHUB TELEMETRY`
 
 <div align="center">
 
