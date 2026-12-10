@@ -128,7 +128,7 @@
 
 ### `LIVE GITHUB TELEMETRY`
 
-<img width="100%" src="./assests/profile-stats.svg" alt="GitHub Telemetry" />
+<img width="100%" src="https://github.com/Skit-025/Skit-025/blob/main/assests/profile-stats.svg" alt="GitHub Telemetry" />
 
 <!-- ═══════════════  UNTOUCHED — DO NOT CHANGE  ═══════════════ -->
 
