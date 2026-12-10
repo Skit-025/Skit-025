@@ -8,15 +8,11 @@
 
 <br/><br/>
 
-<kbd> <a href="https://www.linkedin.com/in/aditya-prasad-barik-838849378">LinkedIn</a> </kbd>
-&nbsp;·&nbsp;
-<kbd> <a href="mailto:codesheritage@gmail.com">Email</a> </kbd>
-&nbsp;·&nbsp;
-<kbd> <a href="https://instagram.com/skit025">Instagram</a> </kbd>
-&nbsp;·&nbsp;
-<kbd> <a href="https://github.com/Skit-025">GitHub</a> </kbd>
-&nbsp;·&nbsp;
-<img src="https://komarev.com/ghpvc/?username=Skit-025&style=flat-square&color=FB923C&labelColor=0D1117&label=VIEWS" align="center" />
+[![GitHub](https://img.shields.io/badge/GitHub-Skit--025-181717?style=flat&logo=github)](https://github.com/Skit-025)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/aditya-prasad-barik-838849378)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:codesheritage@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/skit025)
+:::
 
 </div>
 
