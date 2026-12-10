@@ -128,30 +128,7 @@
 
 ### `LIVE GITHUB TELEMETRY`
 
-<div align="center">
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Skit-025&theme=github_dark" />
-    </td>
-    <td width="50%" align="center">
-      <img width="100%" src="https://streak-stats.demolab.com?user=Skit-025&background=0D1117&border=1E293B&ring=FB923C&fire=FDBA74&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Skit-025&theme=github_dark" />
-    </td>
-    <td width="50%" align="center">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Skit-025&theme=github_dark" />
-    </td>
-  </tr>
-</table>
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Skit-025&theme=github_dark" />
-
-</div>
+<img width="100%" src="./assests/profile-stats.svg" alt="GitHub Telemetry" />
 
 <!-- ═══════════════  UNTOUCHED — DO NOT CHANGE  ═══════════════ -->
 
