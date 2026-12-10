@@ -1,91 +1,146 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440" width="100%" height="100%">
   <defs>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0F17"/>
-      <stop offset="100%" stop-color="#0D1117"/>
-    </linearGradient>
+    <clipPath id="clip">
+      <rect width="980" height="440" rx="12"/>
+    </clipPath>
+
     <style>
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
-      @keyframes glow { 0%, 100% { fill-opacity: 0.22; } 50% { fill-opacity: 0.34; } }
-      .radar-poly { animation: glow 3.5s ease-in-out infinite; }
+      .serif { font-family: 'Georgia', 'Palatino Linotype', 'Book Antiqua', serif; }
+      .mono  { font-family: 'JetBrains Mono', 'SF Mono', Consolas, monospace; }
+
+      @keyframes polyBreath { 0%, 100% { fill-opacity: 0.16; } 50% { fill-opacity: 0.28; } }
+      @keyframes sweepSpin  { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes pulseDot   { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+      .radar-poly { animation: polyBreath 4s ease-in-out infinite; }
+      .sweep-arm  { animation: sweepSpin 16s linear infinite; transform-origin: 240px 228px; }
+      .dot        { animation: pulseDot 2.2s ease-in-out infinite; }
     </style>
   </defs>
 
-  <rect width="920" height="420" rx="14" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <g clip-path="url(#clip)">
+    <!-- Matte Obsidian Paper -->
+    <rect width="980" height="440" fill="#0D0D0F"/>
 
-  <!-- Left: 8-Axis Radar Chart (Center 210, 210 | Max R=135) -->
-  <!-- Grid Octagons: 100%, 75%, 50%, 25% -->
-  <polygon points="210,75 305.5,114.5 345,210 305.5,305.5 210,345 114.5,305.5 75,210 114.5,114.5" fill="none" stroke="#1E293B" stroke-width="1.2"/>
-  <polygon points="210,108.8 281.6,138.4 311.3,210 281.6,281.6 210,311.3 138.4,281.6 108.8,210 138.4,138.4" fill="none" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 3"/>
-  <polygon points="210,142.5 257.7,162.3 277.5,210 257.7,257.7 210,277.5 162.3,257.7 142.5,210 162.3,162.3" fill="none" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 3"/>
-  <polygon points="210,176.3 233.9,186.1 243.8,210 233.9,233.9 210,243.8 186.1,233.9 176.3,210 186.1,186.1" fill="none" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 3"/>
+    <!-- Registration Crosshairs -->
+    <g stroke="#3F3F46" stroke-width="1">
+      <line x1="18" y1="24" x2="28" y2="24"/><line x1="23" y1="19" x2="23" y2="29"/>
+      <line x1="952" y1="24" x2="962" y2="24"/><line x1="957" y1="19" x2="957" y2="29"/>
+      <line x1="18" y1="416" x2="28" y2="416"/><line x1="23" y1="411" x2="23" y2="421"/>
+      <line x1="952" y1="416" x2="962" y2="416"/><line x1="957" y1="411" x2="957" y2="421"/>
+    </g>
 
-  <!-- Axis Spokes -->
-  <line x1="210" y1="210" x2="210" y2="75" stroke="#1E293B" stroke-width="1"/>
-  <line x1="210" y1="210" x2="305.5" y2="114.5" stroke="#1E293B" stroke-width="1"/>
-  <line x1="210" y1="210" x2="345" y2="210" stroke="#1E293B" stroke-width="1"/>
-  <line x1="210" y1="210" x2="305.5" y2="305.5" stroke="#1E293B" stroke-width="1"/>
-  <line x1="210" y1="210" x2="210" y2="345" stroke="#1E293B" stroke-width="1"/>
-  <line x1="210" y1="210" x2="114.5" y2="305.5" stroke="#1E293B" stroke-width="1"/>
-  <line x1="210" y1="210" x2="75" y2="210" stroke="#1E293B" stroke-width="1"/>
-  <line x1="210" y1="210" x2="114.5" y2="114.5" stroke="#1E293B" stroke-width="1"/>
+    <!-- Left: Polar Telemetry Radar (Center: 240, 228 | Max R=132) -->
+    <circle cx="44" cy="40" r="3.5" fill="#D97757" class="dot"/>
+    <text x="56" y="44" fill="#6E6B65" font-size="10.5" class="mono" letter-spacing="1.8">FIG 02 — POLAR CAPABILITY MATRIX</text>
 
-  <!-- Data Polygon -->
-  <polygon points="210,135.8 257.7,162.3 270.8,210 243.4,243.4 210,243.8 190.9,229.1 189.8,210 200.5,200.5"
-           fill="#FB923C" stroke="#FB923C" stroke-width="2.2" class="radar-poly"/>
+    <!-- Outer Degree Tick Ring -->
+    <circle cx="240" cy="228" r="142" fill="none" stroke="#222228" stroke-width="4" stroke-dasharray="1.5 13.38"/>
 
-  <!-- Data Nodes -->
-  <circle cx="210" cy="135.8" r="4" fill="#38BDF8"/>
-  <circle cx="257.7" cy="162.3" r="4" fill="#38BDF8"/>
-  <circle cx="270.8" cy="210" r="4" fill="#38BDF8"/>
-  <circle cx="243.4" cy="243.4" r="4" fill="#38BDF8"/>
-  <circle cx="210" cy="243.8" r="4" fill="#38BDF8"/>
-  <circle cx="190.9" cy="229.1" r="4" fill="#38BDF8"/>
-  <circle cx="189.8" cy="210" r="4" fill="#38BDF8"/>
-  <circle cx="200.5" cy="200.5" r="4" fill="#38BDF8"/>
+    <!-- Concentric Rings (100%, 75%, 50%, 25%) -->
+    <circle cx="240" cy="228" r="132" fill="none" stroke="#27272E" stroke-width="1.1"/>
+    <circle cx="240" cy="228" r="99"  fill="none" stroke="#1E1E24" stroke-width="1" stroke-dasharray="3 4"/>
+    <circle cx="240" cy="228" r="66"  fill="none" stroke="#1E1E24" stroke-width="1" stroke-dasharray="3 4"/>
+    <circle cx="240" cy="228" r="33"  fill="none" stroke="#1E1E24" stroke-width="1" stroke-dasharray="3 4"/>
 
-  <!-- Axis Labels -->
-  <text x="210" y="60" fill="#E2E8F0" font-size="12" class="mono" text-anchor="middle">Python (55%)</text>
-  <text x="315" y="106" fill="#E2E8F0" font-size="12" class="mono" text-anchor="start">Backend (50%)</text>
-  <text x="355" y="214" fill="#E2E8F0" font-size="12" class="mono" text-anchor="start">ML (45%)</text>
-  <text x="315" y="320" fill="#E2E8F0" font-size="12" class="mono" text-anchor="start">Deep Learning (35%)</text>
-  <text x="210" y="366" fill="#E2E8F0" font-size="12" class="mono" text-anchor="middle">DSA (25%)</text>
-  <text x="108" y="320" fill="#E2E8F0" font-size="12" class="mono" text-anchor="end">C++ (20%)</text>
-  <text x="66" y="214" fill="#E2E8F0" font-size="12" class="mono" text-anchor="end">SysDesign (15%)</text>
-  <text x="108" y="106" fill="#E2E8F0" font-size="12" class="mono" text-anchor="end">Cloud (10%)</text>
+    <!-- Axis Spokes -->
+    <g stroke="#202026" stroke-width="1">
+      <line x1="240" y1="228" x2="240"   y2="96"/>
+      <line x1="240" y1="228" x2="333.3" y2="134.7"/>
+      <line x1="240" y1="228" x2="372"   y2="228"/>
+      <line x1="240" y1="228" x2="333.3" y2="321.3"/>
+      <line x1="240" y1="228" x2="240"   y2="360"/>
+      <line x1="240" y1="228" x2="146.7" y2="321.3"/>
+      <line x1="240" y1="228" x2="108"   y2="228"/>
+      <line x1="240" y1="228" x2="146.7" y2="134.7"/>
+    </g>
 
-  <!-- Divider -->
-  <line x1="470" y1="36" x2="470" y2="384" stroke="#1E293B" stroke-width="1.2"/>
+    <!-- Rotating Sweep Arm -->
+    <g class="sweep-arm">
+      <line x1="240" y1="228" x2="240" y2="96" stroke="#D97757" stroke-width="1.2" stroke-opacity="0.55"/>
+      <circle cx="240" cy="96" r="2.5" fill="#D97757"/>
+    </g>
 
-  <!-- Right: Telemetry Readout -->
-  <text x="505" y="62" fill="#FB923C" font-size="14" font-weight="700" class="mono" letter-spacing="1">HONEST SKILL TELEMETRY</text>
-  <text x="505" y="84" fill="#64748B" font-size="12" class="sans">Self-assessed, deliberately conservative — moves slowly.</text>
+    <!-- Data Polygon (Py 80, ML 70, DL 60, C++ 60, Backend 50, DSA 50, Cloud 50, SysDes 15) -->
+    <polygon points="240,122.4 305.3,162.7 319.2,228 296,284 240,294 193.3,274.7 174,228 226,214"
+             fill="#D97757" stroke="#D97757" stroke-width="2" stroke-linejoin="round" class="radar-poly"/>
 
-  <!-- Bars -->
-  <g class="mono" font-size="12">
-    <text x="505" y="122" fill="#E2E8F0">🐍 Python &amp; Scripting</text><text x="880" y="122" fill="#38BDF8" text-anchor="end">55%</text>
-    <rect x="505" y="130" width="375" height="6" rx="3" fill="#1E293B"/><rect x="505" y="130" width="206" height="6" rx="3" fill="#FB923C"/>
+    <!-- Data Vertices -->
+    <circle cx="240"   cy="122.4" r="3.8" fill="#EDE9E2" stroke="#D97757" stroke-width="1.5"/>
+    <circle cx="305.3" cy="162.7" r="3.8" fill="#EDE9E2" stroke="#D97757" stroke-width="1.5"/>
+    <circle cx="319.2" cy="228"   r="3.8" fill="#EDE9E2" stroke="#D97757" stroke-width="1.5"/>
+    <circle cx="296"   cy="284"   r="3.8" fill="#EDE9E2" stroke="#D97757" stroke-width="1.5"/>
+    <circle cx="240"   cy="294"   r="3.8" fill="#EDE9E2" stroke="#D97757" stroke-width="1.5"/>
+    <circle cx="193.3" cy="274.7" r="3.8" fill="#EDE9E2" stroke="#D97757" stroke-width="1.5"/>
+    <circle cx="174"   cy="228"   r="3.8" fill="#EDE9E2" stroke="#D97757" stroke-width="1.5"/>
+    <circle cx="226"   cy="214"   r="3.8" fill="#EDE9E2" stroke="#D97757" stroke-width="1.5"/>
 
-    <text x="505" y="156" fill="#E2E8F0">⚙️ Backend Development</text><text x="880" y="156" fill="#38BDF8" text-anchor="end">50%</text>
-    <rect x="505" y="164" width="375" height="6" rx="3" fill="#1E293B"/><rect x="505" y="164" width="187" height="6" rx="3" fill="#FDBA74"/>
+    <!-- Axis Labels -->
+    <text x="240" y="76"  fill="#EDE9E2" font-size="11" class="mono" text-anchor="middle">PY 80</text>
+    <text x="346" y="124" fill="#C8B69E" font-size="11" class="mono" text-anchor="start">ML 70</text>
+    <text x="388" y="232" fill="#C8B69E" font-size="11" class="mono" text-anchor="start">DL 60</text>
+    <text x="346" y="336" fill="#C8B69E" font-size="11" class="mono" text-anchor="start">C++ 60</text>
+    <text x="240" y="388" fill="#8C8982" font-size="11" class="mono" text-anchor="middle">API 50</text>
+    <text x="134" y="336" fill="#8C8982" font-size="11" class="mono" text-anchor="end">DSA 50</text>
+    <text x="92"  y="232" fill="#8C8982" font-size="11" class="mono" text-anchor="end">OPS 50</text>
+    <text x="134" y="124" fill="#6E6B65" font-size="11" class="mono" text-anchor="end">SYS 15</text>
 
-    <text x="505" y="190" fill="#E2E8F0">🤖 Machine Learning</text><text x="880" y="190" fill="#38BDF8" text-anchor="end">45%</text>
-    <rect x="505" y="198" width="375" height="6" rx="3" fill="#1E293B"/><rect x="505" y="198" width="169" height="6" rx="3" fill="#FB923C"/>
+    <!-- Vertical Divider -->
+    <line x1="485" y1="36" x2="485" y2="404" stroke="#222226" stroke-width="1"/>
 
-    <text x="505" y="224" fill="#E2E8F0">🧠 Deep Learning</text><text x="880" y="224" fill="#38BDF8" text-anchor="end">35%</text>
-    <rect x="505" y="232" width="375" height="6" rx="3" fill="#1E293B"/><rect x="505" y="232" width="131" height="6" rx="3" fill="#FDBA74"/>
+    <!-- Right: 20-Segment Hardware Precision Meters (5% per segment) -->
+    <text x="526" y="54" fill="#EDE9E2" font-size="24" class="serif">Honest Skill Telemetry</text>
+    <text x="526" y="75" fill="#6E6B65" font-size="11" class="mono">20-SEGMENT PRECISION READOUT  ·  5% / TICK</text>
+    <line x1="526" y1="88" x2="920" y2="88" stroke="#222226" stroke-width="1"/>
 
-    <text x="505" y="258" fill="#E2E8F0">🔢 DSA &amp; Problem Solving</text><text x="880" y="258" fill="#38BDF8" text-anchor="end">25%</text>
-    <rect x="505" y="266" width="375" height="6" rx="3" fill="#1E293B"/><rect x="505" y="266" width="94" height="6" rx="3" fill="#FB923C"/>
+    <g class="mono" font-size="11.5">
+      <!-- Python 80% (16 segs = 314px) -->
+      <text x="526" y="114" fill="#EDE9E2">PYTHON &amp; SCRIPTING</text><text x="920" y="114" fill="#D97757" text-anchor="end">80%</text>
+      <line x1="526" y1="126" x2="920" y2="126" stroke="#1C1C22" stroke-width="6" stroke-dasharray="14 6"/>
+      <line x1="526" y1="126" x2="840" y2="126" stroke="#D97757" stroke-width="6" stroke-dasharray="14 6"/>
 
-    <text x="505" y="292" fill="#E2E8F0">🧮 C++ &amp; Systems</text><text x="880" y="292" fill="#38BDF8" text-anchor="end">20%</text>
-    <rect x="505" y="300" width="375" height="6" rx="3" fill="#1E293B"/><rect x="505" y="300" width="75" height="6" rx="3" fill="#FDBA74"/>
+      <!-- ML 70% (14 segs = 274px) -->
+      <text x="526" y="150" fill="#EDE9E2">MACHINE LEARNING</text><text x="920" y="150" fill="#D97757" text-anchor="end">70%</text>
+      <line x1="526" y1="162" x2="920" y2="162" stroke="#1C1C22" stroke-width="6" stroke-dasharray="14 6"/>
+      <line x1="526" y1="162" x2="800" y2="162" stroke="#D97757" stroke-width="6" stroke-dasharray="14 6"/>
 
-    <text x="505" y="326" fill="#E2E8F0">🏗️ System Design</text><text x="880" y="326" fill="#38BDF8" text-anchor="end">15%</text>
-    <rect x="505" y="334" width="375" height="6" rx="3" fill="#1E293B"/><rect x="505" y="334" width="56" height="6" rx="3" fill="#FB923C"/>
+      <!-- DL 60% (12 segs = 234px) -->
+      <text x="526" y="186" fill="#EDE9E2">DEEP LEARNING</text><text x="920" y="186" fill="#C8B69E" text-anchor="end">60%</text>
+      <line x1="526" y1="198" x2="920" y2="198" stroke="#1C1C22" stroke-width="6" stroke-dasharray="14 6"/>
+      <line x1="526" y1="198" x2="760" y2="198" stroke="#C8B69E" stroke-width="6" stroke-dasharray="14 6"/>
 
-    <text x="505" y="360" fill="#E2E8F0">☁️ Cloud &amp; MLOps</text><text x="880" y="360" fill="#38BDF8" text-anchor="end">10%</text>
-    <rect x="505" y="368" width="375" height="6" rx="3" fill="#1E293B"/><rect x="505" y="368" width="38" height="6" rx="3" fill="#FDBA74"/>
+      <!-- C++ 60% (12 segs = 234px) -->
+      <text x="526" y="222" fill="#EDE9E2">C++ &amp; SYSTEMS</text><text x="920" y="222" fill="#C8B69E" text-anchor="end">60%</text>
+      <line x1="526" y1="234" x2="920" y2="234" stroke="#1C1C22" stroke-width="6" stroke-dasharray="14 6"/>
+      <line x1="526" y1="234" x2="760" y2="234" stroke="#C8B69E" stroke-width="6" stroke-dasharray="14 6"/>
+
+      <!-- Backend 50% (10 segs = 194px) -->
+      <text x="526" y="258" fill="#C4B9A8">BACKEND DEVELOPMENT</text><text x="920" y="258" fill="#8C8982" text-anchor="end">50%</text>
+      <line x1="526" y1="270" x2="920" y2="270" stroke="#1C1C22" stroke-width="6" stroke-dasharray="14 6"/>
+      <line x1="526" y1="270" x2="720" y2="270" stroke="#8C8982" stroke-width="6" stroke-dasharray="14 6"/>
+
+      <!-- DSA 50% (10 segs = 194px) -->
+      <text x="526" y="294" fill="#C4B9A8">DSA &amp; PROBLEM SOLVING</text><text x="920" y="294" fill="#8C8982" text-anchor="end">50%</text>
+      <line x1="526" y1="306" x2="920" y2="306" stroke="#1C1C22" stroke-width="6" stroke-dasharray="14 6"/>
+      <line x1="526" y1="306" x2="720" y2="306" stroke="#8C8982" stroke-width="6" stroke-dasharray="14 6"/>
+
+      <!-- Cloud & MLOps 50% (10 segs = 194px) -->
+      <text x="526" y="330" fill="#C4B9A8">CLOUD &amp; MLOPS</text><text x="920" y="330" fill="#8C8982" text-anchor="end">50%</text>
+      <line x1="526" y1="342" x2="920" y2="342" stroke="#1C1C22" stroke-width="6" stroke-dasharray="14 6"/>
+      <line x1="526" y1="342" x2="720" y2="342" stroke="#8C8982" stroke-width="6" stroke-dasharray="14 6"/>
+
+      <!-- System Design 15% (3 segs = 54px) -->
+      <text x="526" y="366" fill="#8C8982">SYSTEM DESIGN</text><text x="920" y="366" fill="#6E6B65" text-anchor="end">15%</text>
+      <line x1="526" y1="378" x2="920" y2="378" stroke="#1C1C22" stroke-width="6" stroke-dasharray="14 6"/>
+      <line x1="526" y1="378" x2="580" y2="378" stroke="#52504C" stroke-width="6" stroke-dasharray="14 6"/>
+    </g>
+
+    <!-- Bottom Telemetry Summary -->
+    <line x1="526" y1="398" x2="920" y2="398" stroke="#222226" stroke-width="1"/>
+    <text x="526" y="414" fill="#52504C" font-size="10" class="mono">PRIMARY: PYTHON / ML</text>
+    <text x="920" y="414" fill="#D97757" font-size="10" class="mono" text-anchor="end">COMPOUNDING DAILY</text>
   </g>
+
+  <!-- Crisp Matte Frame -->
+  <rect x="0.75" y="0.75" width="978.5" height="438.5" rx="11.5" fill="none" stroke="#222226" stroke-width="1.5"/>
 </svg>
