@@ -74,7 +74,7 @@
 ### `03 // SKILL RADAR & TELEMETRY`
 
 <div align="center">
-  <img width="100%" src="./assets/skill-radar.svg" alt="Skill Radar and Honest Telemetry" />
+  <img width="100%" src="https://github.com/Skit-025/Skit-025/blob/main/assests/skill-radar.svg" alt="Skill Radar and Honest Telemetry" />
 </div>
 
 ---
