@@ -8,13 +8,19 @@
 
 <br/><br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Skit--025-181717?style=flat&logo=github)](https://github.com/Skit-025)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/aditya-prasad-barik-838849378)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:codesheritage@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/skit025)
-:::
+<br/>
+<!-- ──────────────────────  QUICK BADGE ROW  ──────────────────────── -->
 
-</div>
+![Profile Views](https://komarev.com/ghpvc/?username=Skit-025&style=for-the-badge&color=4f46e5&labelColor=0d0d0d&label=PROFILE+VIEWS)
+&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-4f46e5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0d0d)](https://www.linkedin.com/in/aditya-prasad-barik-838849378)
+&nbsp;
+[![Email](https://img.shields.io/badge/Email-Reach%20Out-7c3aed?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0d0d)](mailto:codesheritage@gmail.com)
+&nbsp;
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-6366f1?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d0d0d)](https://instagram.com/skit025)
+
+<br/>
+
 
 <br/>
 
