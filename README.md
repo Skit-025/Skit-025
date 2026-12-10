@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img width="100%" src="./assets/hero-hud.svg" alt="Aditya Prasad Barik HUD Banner" />
+<img width="100%" src="https://github.com/Skit-025/Skit-025/blob/main/assests/hero-hud.svg" alt="Aditya Prasad Barik HUD Banner" />
 
 <br/><br/>
 
