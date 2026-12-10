@@ -49,6 +49,8 @@
 
 <!-- ═══════════════  TECH I REACH FOR  ═══════════════ -->
 
+<!-- ═══════════════  TECH I REACH FOR  ═══════════════ -->
+
 <div align="center">
   <h2>🧰 What's in the Toolbox</h2>
   <sub>grouped by what I use them for, not to impress a scanner-bot</sub>
@@ -60,53 +62,53 @@
   <tr>
     <td width="50%" valign="top">
       <strong>💻 Languages &amp; ⚙️ Backend</strong><br/><br/>
-      <img height="25" src="https://img.shields.io/badge/Python-F5F5F7?style=for-the-badge&logo=python&logoColor=3776AB" />
-      <img height="25" src="https://img.shields.io/badge/C++-F5F5F7?style=for-the-badge&logo=cplusplus&logoColor=00599C" />
-      <img height="25" src="https://img.shields.io/badge/C-F5F5F7?style=for-the-badge&logo=c&logoColor=A8B9CC" />
-      <img height="25" src="https://img.shields.io/badge/Java-F5F5F7?style=for-the-badge&logo=openjdk&logoColor=EA2D2E" />
-      <img height="25" src="https://img.shields.io/badge/Bash-F5F5F7?style=for-the-badge&logo=gnubash&logoColor=4EAA25" />
-      <img height="25" src="https://img.shields.io/badge/FastAPI-F5F5F7?style=for-the-badge&logo=fastapi&logoColor=009688" />
-      <img height="25" src="https://img.shields.io/badge/Flask-F5F5F7?style=for-the-badge&logo=flask&logoColor=000000" />
-      <img height="25" src="https://img.shields.io/badge/Django-F5F5F7?style=for-the-badge&logo=django&logoColor=092E20" />
-      <img height="25" src="https://img.shields.io/badge/Socket.io-F5F5F7?style=for-the-badge&logo=socketdotio&logoColor=010101" />
-      <img height="25" src="https://img.shields.io/badge/Tomcat-F5F5F7?style=for-the-badge&logo=apachetomcat&logoColor=F8DC75" />
-      <img height="25" src="https://img.shields.io/badge/Twilio-F5F5F7?style=for-the-badge&logo=twilio&logoColor=F22F46" />
-      <img height="25" src="https://img.shields.io/badge/NPM-F5F5F7?style=for-the-badge&logo=npm&logoColor=CB3837" />
+      <img height="25" src="https://img.shields.io/badge/Python-141417?style=for-the-badge&logo=python&logoColor=D97757" />
+      <img height="25" src="https://img.shields.io/badge/C++-141417?style=for-the-badge&logo=cplusplus&logoColor=C8B69E" />
+      <img height="25" src="https://img.shields.io/badge/C-141417?style=for-the-badge&logo=c&logoColor=A8B9CC" />
+      <img height="25" src="https://img.shields.io/badge/Java-141417?style=for-the-badge&logo=openjdk&logoColor=D97757" />
+      <img height="25" src="https://img.shields.io/badge/Bash-141417?style=for-the-badge&logo=gnubash&logoColor=4EAA25" />
+      <img height="25" src="https://img.shields.io/badge/FastAPI-141417?style=for-the-badge&logo=fastapi&logoColor=009688" />
+      <img height="25" src="https://img.shields.io/badge/Flask-141417?style=for-the-badge&logo=flask&logoColor=EDE9E2" />
+      <img height="25" src="https://img.shields.io/badge/Django-141417?style=for-the-badge&logo=django&logoColor=44B78B" />
+      <img height="25" src="https://img.shields.io/badge/Socket.io-141417?style=for-the-badge&logo=socketdotio&logoColor=EDE9E2" />
+      <img height="25" src="https://img.shields.io/badge/Tomcat-141417?style=for-the-badge&logo=apachetomcat&logoColor=F8DC75" />
+      <img height="25" src="https://img.shields.io/badge/Twilio-141417?style=for-the-badge&logo=twilio&logoColor=F22F46" />
+      <img height="25" src="https://img.shields.io/badge/NPM-141417?style=for-the-badge&logo=npm&logoColor=CB3837" />
     </td>
     <td width="50%" valign="top">
       <strong>🤖 AI, ML &amp; 📊 Data Science</strong><br/><br/>
-      <img height="25" src="https://img.shields.io/badge/PyTorch-F5F5F7?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" />
-      <img height="25" src="https://img.shields.io/badge/TensorFlow-F5F5F7?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" />
-      <img height="25" src="https://img.shields.io/badge/Keras-F5F5F7?style=for-the-badge&logo=keras&logoColor=D00000" />
-      <img height="25" src="https://img.shields.io/badge/Scikit--Learn-F5F5F7?style=for-the-badge&logo=scikit-learn&logoColor=F7931E" />
-      <img height="25" src="https://img.shields.io/badge/OpenCV-F5F5F7?style=for-the-badge&logo=opencv&logoColor=5C3EE8" />
-      <img height="25" src="https://img.shields.io/badge/CUDA-F5F5F7?style=for-the-badge&logo=nvidia&logoColor=76B900" />
-      <img height="25" src="https://img.shields.io/badge/NumPy-F5F5F7?style=for-the-badge&logo=numpy&logoColor=013243" />
-      <img height="25" src="https://img.shields.io/badge/Pandas-F5F5F7?style=for-the-badge&logo=pandas&logoColor=150458" />
-      <img height="25" src="https://img.shields.io/badge/Matplotlib-F5F5F7?style=for-the-badge&logo=matplotlib&logoColor=11557C" />
-      <img height="25" src="https://img.shields.io/badge/SciPy-F5F5F7?style=for-the-badge&logo=scipy&logoColor=8CAAE6" />
-      <img height="25" src="https://img.shields.io/badge/Anaconda-F5F5F7?style=for-the-badge&logo=anaconda&logoColor=44A833" />
+      <img height="25" src="https://img.shields.io/badge/PyTorch-141417?style=for-the-badge&logo=pytorch&logoColor=D97757" />
+      <img height="25" src="https://img.shields.io/badge/TensorFlow-141417?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" />
+      <img height="25" src="https://img.shields.io/badge/Keras-141417?style=for-the-badge&logo=keras&logoColor=D00000" />
+      <img height="25" src="https://img.shields.io/badge/Scikit--Learn-141417?style=for-the-badge&logo=scikit-learn&logoColor=F7931E" />
+      <img height="25" src="https://img.shields.io/badge/OpenCV-141417?style=for-the-badge&logo=opencv&logoColor=C8B69E" />
+      <img height="25" src="https://img.shields.io/badge/CUDA-141417?style=for-the-badge&logo=nvidia&logoColor=76B900" />
+      <img height="25" src="https://img.shields.io/badge/NumPy-141417?style=for-the-badge&logo=numpy&logoColor=4DABCF" />
+      <img height="25" src="https://img.shields.io/badge/Pandas-141417?style=for-the-badge&logo=pandas&logoColor=EDE9E2" />
+      <img height="25" src="https://img.shields.io/badge/Matplotlib-141417?style=for-the-badge&logo=matplotlib&logoColor=C8B69E" />
+      <img height="25" src="https://img.shields.io/badge/SciPy-141417?style=for-the-badge&logo=scipy&logoColor=8CAAE6" />
+      <img height="25" src="https://img.shields.io/badge/Anaconda-141417?style=for-the-badge&logo=anaconda&logoColor=44A833" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong>🗄️ Databases &amp; ☁️ Cloud / DevOps</strong><br/><br/>
-      <img height="25" src="https://img.shields.io/badge/PostgreSQL-F5F5F7?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
-      <img height="25" src="https://img.shields.io/badge/MySQL-F5F5F7?style=for-the-badge&logo=mysql&logoColor=4479A1" />
-      <img height="25" src="https://img.shields.io/badge/MongoDB-F5F5F7?style=for-the-badge&logo=mongodb&logoColor=47A248" />
-      <img height="25" src="https://img.shields.io/badge/AWS-F5F5F7?style=for-the-badge&logo=amazonaws&logoColor=FF9900" />
-      <img height="25" src="https://img.shields.io/badge/Azure-F5F5F7?style=for-the-badge&logo=microsoftazure&logoColor=0078D4" />
-      <img height="25" src="https://img.shields.io/badge/Vercel-F5F5F7?style=for-the-badge&logo=vercel&logoColor=000000" />
-      <img height="25" src="https://img.shields.io/badge/Netlify-F5F5F7?style=for-the-badge&logo=netlify&logoColor=00C7B7" />
-      <img height="25" src="https://img.shields.io/badge/Git-F5F5F7?style=for-the-badge&logo=git&logoColor=F05032" />
-      <img height="25" src="https://img.shields.io/badge/GitHub-F5F5F7?style=for-the-badge&logo=github&logoColor=181717" />
+      <img height="25" src="https://img.shields.io/badge/PostgreSQL-141417?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+      <img height="25" src="https://img.shields.io/badge/MySQL-141417?style=for-the-badge&logo=mysql&logoColor=4479A1" />
+      <img height="25" src="https://img.shields.io/badge/MongoDB-141417?style=for-the-badge&logo=mongodb&logoColor=47A248" />
+      <img height="25" src="https://img.shields.io/badge/AWS-141417?style=for-the-badge&logo=amazonaws&logoColor=FF9900" />
+      <img height="25" src="https://img.shields.io/badge/Azure-141417?style=for-the-badge&logo=microsoftazure&logoColor=0078D4" />
+      <img height="25" src="https://img.shields.io/badge/Vercel-141417?style=for-the-badge&logo=vercel&logoColor=EDE9E2" />
+      <img height="25" src="https://img.shields.io/badge/Netlify-141417?style=for-the-badge&logo=netlify&logoColor=00C7B7" />
+      <img height="25" src="https://img.shields.io/badge/Git-141417?style=for-the-badge&logo=git&logoColor=D97757" />
+      <img height="25" src="https://img.shields.io/badge/GitHub-141417?style=for-the-badge&logo=github&logoColor=EDE9E2" />
     </td>
     <td width="50%" valign="top">
       <strong>🎨 Creative &amp; Hardware</strong><br/><br/>
-      <img height="25" src="https://img.shields.io/badge/Blender-F5F5F7?style=for-the-badge&logo=blender&logoColor=F5792A" />
-      <img height="25" src="https://img.shields.io/badge/Canva-F5F5F7?style=for-the-badge&logo=canva&logoColor=00C4CC" />
-      <img height="25" src="https://img.shields.io/badge/NVIDIA-F5F5F7?style=for-the-badge&logo=nvidia&logoColor=76B900" />
-      <img height="25" src="https://img.shields.io/badge/AMD-F5F5F7?style=for-the-badge&logo=amd&logoColor=ED1C24" />
+      <img height="25" src="https://img.shields.io/badge/Blender-141417?style=for-the-badge&logo=blender&logoColor=D97757" />
+      <img height="25" src="https://img.shields.io/badge/Canva-141417?style=for-the-badge&logo=canva&logoColor=00C4CC" />
+      <img height="25" src="https://img.shields.io/badge/NVIDIA-141417?style=for-the-badge&logo=nvidia&logoColor=76B900" />
+      <img height="25" src="https://img.shields.io/badge/AMD-141417?style=for-the-badge&logo=amd&logoColor=ED1C24" />
     </td>
   </tr>
 </table>
@@ -114,12 +116,6 @@
 <div align="center">
   <sub>⚙️ <em>Code • Learn • Build • Deploy • Repeat</em></sub>
 </div>
-<div align="center">
-
-### ⚙️ *Code • Learn • Build • Deploy • Repeat*
-
-</div>
-
 ---
 
 ### `SKILL RADAR & TELEMETRY`
