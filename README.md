@@ -129,27 +129,12 @@
 ### `STREAK TELEMETRY`
 
 <img width="100%" src="https://raw.githubusercontent.com/Skit-025/Skit-025/main/assests/streak-stats.svg" alt="GitHub Streak Telemetry" />
-
-<!-- ═══════════════  UNTOUCHED — DO NOT CHANGE  ═══════════════ -->
-
-<h2 align="center">🔥 Contribution Streak</h2>
-
 <div align="center">
-
-<br/>
-<img src="https://ghchart.rshah.org/7C3AED/Skit-025" />
-<br/>
-
+<h2><code>"Code 👨‍💻 is the nearest thing to magic 🪄 that exists."</code></h2>
+<h3>Still figuring a lot out. That's kind of the point.</h3>
 </div>
-
----
-
-<div align="center">
-
-<h3><code>"Code 👨‍💻 is the nearest thing to magic 🪄 that exists."</code></h3>
-<sub>Still figuring a lot out. That's kind of the point.</sub>
-
-<br/><br/>
+<br/>
+<br/>
 
 <img width="100%" src="https://github.com/Skit-025/Skit-025/blob/output/github-snake-dark.svg"/>
 
