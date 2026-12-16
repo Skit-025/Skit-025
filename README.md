@@ -24,13 +24,7 @@
 
 <br/>
 
-<div align="center">
-
-<img src="profile.jpeg" width="240" alt="Aditya Prasad Barik" />
-
-<h2>A D I T Y A &nbsp; P R A S A D &nbsp; B A R I K</h2>
-
-<sub>`India` &nbsp;·&nbsp; `CSE Undergrad` &nbsp;·&nbsp; `ML × Backend` &nbsp;·&nbsp; `Open to Internships`</sub>
+<h2><sub>India &nbsp;·&nbsp; CSE Undergrad &nbsp;·&nbsp; ML × Backend &nbsp;·&nbsp; Open to Internships and JOB Offers</sub></h2>
 
 <br/><br/>
 
