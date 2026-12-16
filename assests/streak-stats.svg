@@ -1,30 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 260" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 310" width="100%" height="100%">
   <defs>
-    <clipPath id="clip"><rect width="980" height="260" rx="12"/></clipPath>
+    <clipPath id="clip"><rect width="980" height="310" rx="12"/></clipPath>
+    <radialGradient id="dialGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D97757" stop-opacity="0.16"/>
+      <stop offset="65%" stop-color="#D97757" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#0D0D0F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D97757"/>
+      <stop offset="100%" stop-color="#C8B69E"/>
+    </linearGradient>
     <style>
       .serif { font-family: 'Georgia', 'Palatino Linotype', 'Book Antiqua', serif; }
       .mono  { font-family: 'JetBrains Mono', 'SF Mono', Consolas, monospace; }
-      @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
-      @keyframes ringGlow { 0%, 100% { stroke-opacity: 0.85; } 50% { stroke-opacity: 1; } }
-      .dot       { animation: pulseDot 2.2s ease-in-out infinite; }
-      .ring-live { animation: ringGlow 2.8s ease-in-out infinite; }
+      @keyframes pulseDot  { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      @keyframes orbitSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes barGlow   { 0%, 100% { fill-opacity: 0.82; } 50% { fill-opacity: 1; } }
+      .dot          { animation: pulseDot 2.2s ease-in-out infinite; }
+      .reticle-spin { animation: orbitSlow 28s linear infinite; transform-origin: 132px 148px; }
+      .peak-bar     { animation: barGlow 2.4s ease-in-out infinite; }
     </style>
   </defs>
   <g clip-path="url(#clip)">
     <!-- Matte Obsidian Paper -->
-    <rect width="980" height="260" fill="#0D0D0F"/>
+    <rect width="980" height="310" fill="#0D0D0F"/>
 
     <!-- Registration Crosshairs -->
     <g stroke="#3F3F46" stroke-width="1">
       <line x1="18" y1="24" x2="28" y2="24"/><line x1="23" y1="19" x2="23" y2="29"/>
       <line x1="952" y1="24" x2="962" y2="24"/><line x1="957" y1="19" x2="957" y2="29"/>
-      <line x1="18" y1="236" x2="28" y2="236"/><line x1="23" y1="231" x2="23" y2="241"/>
-      <line x1="952" y1="236" x2="962" y2="236"/><line x1="957" y1="231" x2="957" y2="241"/>
+      <line x1="18" y1="286" x2="28" y2="286"/><line x1="23" y1="281" x2="23" y2="291"/>
+      <line x1="952" y1="286" x2="962" y2="286"/><line x1="957" y1="281" x2="957" y2="291"/>
     </g>
 
     <!-- Header -->
     <circle cx="48" cy="41" r="3.8" fill="#D97757" class="dot"/>
     <text x="60" y="46" fill="#EDE9E2" font-size="23" class="serif">Contribution Streak</text>
+<<<<<<< Updated upstream
     <text x="932" y="45" fill="#6E6B65" font-size="10.5" class="mono" text-anchor="end">ALL-TIME GRAPHQL  ·  SKIT-025  ·  ACTIVE TODAY</text>
     <line x1="48" y1="62" x2="932" y2="62" stroke="#222226" stroke-width="1"/>
 
@@ -40,10 +52,32 @@
     <text x="174" y="98"  fill="#D97757" font-size="10" class="mono" letter-spacing="1.4">CURRENT STREAK</text>
     <text x="174" y="138" fill="#EDE9E2" font-size="38" font-weight="700" class="mono">14 <tspan font-size="14" fill="#8C8982" font-weight="400">DAYS</tspan></text>
     <text x="174" y="160" fill="#6E6B65" font-size="10" class="mono">DEC 03, 2026  →  DEC 16, 2026</text>
+=======
+    <text x="932" y="45" fill="#6E6B65" font-size="10.5" class="mono" text-anchor="end">FIG 04 — TEMPORAL CADENCE  ·  SKIT-025  ·  IDLE</text>
+    <line x1="48"  y1="62" x2="104" y2="62" stroke="#D97757" stroke-width="2"/>
+    <line x1="112" y1="62" x2="932" y2="62" stroke="#222226" stroke-width="1"/>
+
+    <!-- Zone 1: Chronometer Dial + Current Streak -->
+    <circle cx="132" cy="148" r="72" fill="url(#dialGlow)"/>
+    <circle cx="132" cy="148" r="64" fill="none" stroke="#222228" stroke-width="4" stroke-dasharray="1.5 11.8"/>
+    <circle cx="132" cy="148" r="56" fill="none" stroke="#27272E" stroke-width="1" stroke-dasharray="14 8 3 8" class="reticle-spin"/>
+    <circle cx="132" cy="148" r="48" fill="none" stroke="#18181D" stroke-width="6"/>
+    <circle cx="132" cy="148" r="48" fill="none" stroke="url(#arcGrad)" stroke-width="6" stroke-linecap="round"
+            stroke-dasharray="0.0 301.59" transform="rotate(-90 132 148)"/>
+    
+    <text x="132" y="154" fill="#EDE9E2" font-size="28" font-weight="700" class="mono" text-anchor="middle">0</text>
+    <text x="132" y="170" fill="#D97757" font-size="8.5" class="mono" text-anchor="middle" letter-spacing="1.6">DAYS</text>
+
+    <text x="222" y="102" fill="#D97757" font-size="10" class="mono" letter-spacing="1.4">◆  CURRENT STREAK</text>
+    <text x="222" y="148" fill="#EDE9E2" font-size="42" font-weight="700" class="mono">0 <tspan font-size="13" fill="#8C8982" font-weight="400">DAYS</tspan></text>
+    <text x="222" y="172" fill="#6E6B65" font-size="10" class="mono">NO ACTIVE WINDOW</text>
+    <text x="222" y="196" fill="#8C8982" font-size="9.5" class="mono" letter-spacing="0.8">0% OF ALL-TIME PEAK</text>
+>>>>>>> Stashed changes
 
     <!-- Center Divider -->
-    <line x1="490" y1="78" x2="490" y2="174" stroke="#222226" stroke-width="1"/>
+    <line x1="488" y1="78" x2="488" y2="212" stroke="#222226" stroke-width="1"/>
 
+<<<<<<< Updated upstream
     <!-- Right Zone: Longest Streak Ever -->
     <text x="526" y="98"  fill="#C8B69E" font-size="10" class="mono" letter-spacing="1.4">LONGEST STREAK EVER</text>
     <text x="526" y="138" fill="#C8B69E" font-size="38" font-weight="700" class="mono">98 <tspan font-size="14" fill="#8C8982" font-weight="400">DAYS</tspan></text>
@@ -60,6 +94,31 @@
     <text x="48"  y="204" fill="#6E6B65" font-size="9.5" class="mono" letter-spacing="1.2">30-DAY STREAK PULSE</text>
     <text x="932" y="204" fill="#8C8982" font-size="9.5" class="mono" text-anchor="end">T-30D  →  TODAY</text>
     <rect x="48.0" y="216" width="23" height="10" rx="2" fill="#18181D" fill-opacity="1" stroke="#222226" stroke-width="0.8"/><rect x="77.6" y="216" width="23" height="10" rx="2" fill="#18181D" fill-opacity="1" stroke="#222226" stroke-width="0.8"/><rect x="107.2" y="216" width="23" height="10" rx="2" fill="#18181D" fill-opacity="1" stroke="#222226" stroke-width="0.8"/><rect x="136.8" y="216" width="23" height="10" rx="2" fill="#18181D" fill-opacity="1" stroke="#222226" stroke-width="0.8"/><rect x="166.4" y="216" width="23" height="10" rx="2" fill="#18181D" fill-opacity="1" stroke="#222226" stroke-width="0.8"/><rect x="196.0" y="216" width="23" height="10" rx="2" fill="#18181D" fill-opacity="1" stroke="#222226" stroke-width="0.8"/><rect x="225.6" y="216" width="23" height="10" rx="2" fill="#18181D" fill-opacity="1" stroke="#222226" stroke-width="0.8"/><rect x="255.2" y="216" width="23" height="10" rx="2" fill="#18181D" fill-opacity="1" stroke="#222226" stroke-width="0.8"/><rect x="284.8" y="216" width="23" height="10" rx="2" fill="#18181D" fill-opacity="1" stroke="#222226" stroke-width="0.8"/><rect x="314.4" y="216" width="23" height="10" rx="2" fill="#18181D" fill-opacity="1" stroke="#222226" stroke-width="0.8"/><rect x="344.0" y="216" width="23" height="10" rx="2" fill="#18181D" fill-opacity="1" stroke="#222226" stroke-width="0.8"/><rect x="373.6" y="216" width="23" height="10" rx="2" fill="#18181D" fill-opacity="1" stroke="#222226" stroke-width="0.8"/><rect x="403.2" y="216" width="23" height="10" rx="2" fill="#18181D" fill-opacity="1" stroke="#222226" stroke-width="0.8"/><rect x="432.8" y="216" width="23" height="10" rx="2" fill="#18181D" fill-opacity="1" stroke="#222226" stroke-width="0.8"/><rect x="462.4" y="216" width="23" height="10" rx="2" fill="#C8B69E" fill-opacity="0.42" stroke="none" stroke-width="0.8"/><rect x="492.0" y="216" width="23" height="10" rx="2" fill="#18181D" fill-opacity="1" stroke="#222226" stroke-width="0.8"/><rect x="521.6" y="216" width="23" height="10" rx="2" fill="#D97757" fill-opacity="0.42" stroke="none" stroke-width="0.8"/><rect x="551.2" y="216" width="23" height="10" rx="2" fill="#D97757" fill-opacity="0.43" stroke="none" stroke-width="0.8"/><rect x="580.8" y="216" width="23" height="10" rx="2" fill="#D97757" fill-opacity="0.46" stroke="none" stroke-width="0.8"/><rect x="610.4" y="216" width="23" height="10" rx="2" fill="#D97757" fill-opacity="0.43" stroke="none" stroke-width="0.8"/><rect x="640.0" y="216" width="23" height="10" rx="2" fill="#D97757" fill-opacity="0.41" stroke="none" stroke-width="0.8"/><rect x="669.6" y="216" width="23" height="10" rx="2" fill="#D97757" fill-opacity="0.81" stroke="none" stroke-width="0.8"/><rect x="699.2" y="216" width="23" height="10" rx="2" fill="#D97757" fill-opacity="0.73" stroke="none" stroke-width="0.8"/><rect x="728.8" y="216" width="23" height="10" rx="2" fill="#D97757" fill-opacity="1.00" stroke="none" stroke-width="0.8"/><rect x="758.4" y="216" width="23" height="10" rx="2" fill="#D97757" fill-opacity="0.60" stroke="none" stroke-width="0.8"/><rect x="788.0" y="216" width="23" height="10" rx="2" fill="#D97757" fill-opacity="0.81" stroke="none" stroke-width="0.8"/><rect x="817.6" y="216" width="23" height="10" rx="2" fill="#D97757" fill-opacity="0.64" stroke="none" stroke-width="0.8"/><rect x="847.2" y="216" width="23" height="10" rx="2" fill="#D97757" fill-opacity="0.73" stroke="none" stroke-width="0.8"/><rect x="876.8" y="216" width="23" height="10" rx="2" fill="#D97757" fill-opacity="0.62" stroke="none" stroke-width="0.8"/><rect x="906.4" y="216" width="23" height="10" rx="2" fill="#D97757" fill-opacity="0.58" stroke="none" stroke-width="0.8"/>
+=======
+    <!-- Zone 2: Longest Streak Ever + All-Time Telemetry -->
+    <text x="518" y="102" fill="#C8B69E" font-size="10" class="mono" letter-spacing="1.4">◆  LONGEST STREAK EVER</text>
+    <text x="518" y="148" fill="#C8B69E" font-size="42" font-weight="700" class="mono">0 <tspan font-size="13" fill="#8C8982" font-weight="400">DAYS</tspan></text>
+    <text x="518" y="172" fill="#6E6B65" font-size="10" class="mono">NO ACTIVE WINDOW</text>
+
+    <!-- Comparative 16-Segment Meter -->
+    <line x1="518" y1="201" x2="738" y2="201" stroke="#1C1C22" stroke-width="5" stroke-dasharray="10 4"/>
+    
+
+    <!-- Far-Right All-Time Stack -->
+    <text x="932" y="98"  fill="#6E6B65" font-size="9" class="mono" text-anchor="end" letter-spacing="1">ALL-TIME CONTRIBS</text>
+    <text x="932" y="118" fill="#EDE9E2" font-size="18" font-weight="700" class="mono" text-anchor="end">0</text>
+    <text x="932" y="142" fill="#6E6B65" font-size="9" class="mono" text-anchor="end" letter-spacing="1">ACTIVE DAYS</text>
+    <text x="932" y="161" fill="#C8B69E" font-size="16" font-weight="700" class="mono" text-anchor="end">0</text>
+    <text x="932" y="185" fill="#6E6B65" font-size="9" class="mono" text-anchor="end" letter-spacing="1">BEST SINGLE DAY</text>
+    <text x="932" y="204" fill="#D97757" font-size="15" font-weight="700" class="mono" text-anchor="end">0</text>
+
+    <!-- Zone 3: 30-Day Streak Waveform -->
+    <line x1="48" y1="226" x2="932" y2="226" stroke="#222226" stroke-width="1"/>
+    <text x="48"  y="244" fill="#6E6B65" font-size="9.5" class="mono" letter-spacing="1.2">30-DAY STREAK WAVEFORM</text>
+    <text x="932" y="244" fill="#8C8982" font-size="9.5" class="mono" text-anchor="end">T-30D  ·  PEAK 1/DAY  ·  TODAY</text>
+    <rect x="48.0" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="77.6" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="107.2" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="136.8" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="166.4" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="196.0" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="225.6" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="255.2" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="284.8" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="314.4" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="344.0" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="373.6" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="403.2" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="432.8" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="462.4" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="492.0" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="521.6" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="551.2" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="580.8" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="610.4" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="640.0" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="669.6" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="699.2" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="728.8" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="758.4" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="788.0" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="817.6" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="847.2" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="876.8" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/><rect x="906.4" y="279" width="22" height="3" rx="1.2" fill="#1C1C22"/>
+    <line x1="48" y1="283" x2="932" y2="283" stroke="#1E1E24" stroke-width="1"/>
+>>>>>>> Stashed changes
   </g>
-  <rect x="0.75" y="0.75" width="978.5" height="258.5" rx="11.5" fill="none" stroke="#222226" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="978.5" height="308.5" rx="11.5" fill="none" stroke="#222226" stroke-width="1.5"/>
 </svg>
