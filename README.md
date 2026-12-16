@@ -124,6 +124,12 @@
 
 <img width="100%" src="https://github.com/Skit-025/Skit-025/blob/main/assests/profile-stats.svg" alt="GitHub Telemetry" />
 
+---
+
+### `STREAK TELEMETRY`
+
+<img width="100%" src="https://github.com/Skit-025/Skit-025/blob/main/assests/streak-stats.svg" alt="GitHub Streak Telemetry" />
+
 <!-- ═══════════════  UNTOUCHED — DO NOT CHANGE  ═══════════════ -->
 
 <h2 align="center">🔥 Contribution Streak</h2>
