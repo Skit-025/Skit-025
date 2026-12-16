@@ -128,7 +128,7 @@
 
 ### `STREAK TELEMETRY`
 
-<img width="100%" src="assests/streak-stats.svg" alt="GitHub Streak Telemetry" />
+<img width="100%" src="https://raw.githubusercontent.com/Skit-025/Skit-025/main/assests/streak-stats.svg" alt="GitHub Streak Telemetry" />
 
 <!-- ═══════════════  UNTOUCHED — DO NOT CHANGE  ═══════════════ -->
 
