@@ -139,7 +139,6 @@
 <img width="100%" src="https://github.com/Skit-025/Skit-025/blob/output/github-snake-dark.svg"/>
 
 <br/>
-
-<sub><code>logging off for now, not for good. // Skit-025</code></sub>
-
+<div align="center">
+<h4><code>logging off for now, not for good. - Skit-025</code></h4>
 </div>
