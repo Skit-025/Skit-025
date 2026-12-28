@@ -21,30 +21,6 @@
 
 <br/>
 
-
-<br/>
-
-<h2><sub>India &nbsp;·&nbsp; CSE Undergrad &nbsp;·&nbsp; ML × Backend &nbsp;·&nbsp; Open to Internships and JOB Offers</sub></h2>
-
-<br/><br/>
-
-> *"Somewhere between understanding backpropagation and debugging why my FastAPI server is hanging again."*
-
-<br/>
-
-**Building** end-to-end Deep Learning &amp; resilient Backends in **Python** &amp; **C++**.<br/>
-<sub>Not a 10x engineer — just shipping small things that work and compounding in public.</sub>
-
-</div>
-
----
-
-<br/>
-
-<!-- ═══════════════  TECH I REACH FOR  ═══════════════ -->
-
-<!-- ═══════════════  TECH I REACH FOR  ═══════════════ -->
-
 <div align="center">
   <h2>🧰 What's in the Toolbox</h2>
   <sub>grouped by what I use them for, not to impress a scanner-bot</sub>
@@ -137,6 +113,24 @@
 <br/>
 
 <img width="100%" src="https://github.com/Skit-025/Skit-025/blob/output/github-snake-dark.svg"/>
+
+<br/>
+<br/>
+
+<h2><sub>India &nbsp;·&nbsp; CSE Undergrad &nbsp;·&nbsp; ML × Backend &nbsp;·&nbsp; Open to Internships and JOB Offers</sub></h2>
+
+<br/><br/>
+
+> *"Somewhere between understanding backpropagation and debugging why my FastAPI server is hanging again."*
+
+<br/>
+
+**Building** end-to-end Deep Learning &amp; resilient Backends in **Python** &amp; **C++**.<br/>
+<sub>Not a 10x engineer — just shipping small things that work and compounding in public.</sub>
+
+</div>
+
+---
 
 <br/>
 <div align="center">
